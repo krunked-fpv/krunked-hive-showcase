@@ -3,7 +3,7 @@
 > **Core Thesis:** Single-agent chat boxes hit a hard context ceiling. Naive multi-agent swarms collapse into merge conflicts, context rot, and runaway token burn. The leverage lives in **harness engineering** — *greater than the sum of its parts. Brains, not bodies.*
 
 
-https://github.com/user-attachments/assets/a1b94b77-4921-4a6d-9efb-9f0874496ba1
+https://github.com/user-attachments/assets/d274c34f-fc4b-4544-9132-a2fc32928ba0
 
 
 **HD Cuts (1080p @ 60fps):** [10s Teaser](https://github.com/krunked-fpv/krunked-hive-showcase/releases/download/v1.0-showcase/krunked-hive-10s.mp4) · [30s Flagship Trailer](https://github.com/krunked-fpv/krunked-hive-showcase/releases/download/v1.0-showcase/krunked-hive-30s.mp4) · [2-Minute Architecture Deep Dive](https://github.com/krunked-fpv/krunked-hive-showcase/releases/download/v1.0-showcase/krunked-hive-120s.mp4)
