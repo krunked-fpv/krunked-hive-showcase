@@ -2,7 +2,9 @@
 
 > **Core Thesis:** Single-agent chat boxes hit a hard context ceiling. Naive multi-agent swarms collapse into merge conflicts, context rot, and runaway token burn. The leverage lives in **harness engineering** — *greater than the sum of its parts. Brains, not bodies.*
 
-<!-- DEMO_HERO_SLOT -->
+![Krunked Hive — 10s Preview](./media/krunked-hive-10s-readme.gif)
+
+**HD Cuts (1080p @ 60fps):** [10s Teaser](https://github.com/krunked-fpv/krunked-hive-showcase/releases/download/v1.0-showcase/krunked-hive-10s.mp4) · [30s Flagship Trailer](https://github.com/krunked-fpv/krunked-hive-showcase/releases/download/v1.0-showcase/krunked-hive-30s.mp4) · [2-Minute Architecture Deep Dive](https://github.com/krunked-fpv/krunked-hive-showcase/releases/download/v1.0-showcase/krunked-hive-120s.mp4)
 
 **[Read the Full Engineering Case Study →](./CASE_STUDY.md)** · **[Watch Demo Cuts (Releases) →](https://github.com/krunked-fpv/krunked-hive-showcase/releases)** · **[LinkedIn →](https://www.linkedin.com/in/alexgoresch/)**
 
@@ -36,3 +38,4 @@ After its initial bootstrap, Krunked Hive was designed, refactored, audited, and
 ---
 
 *Core implementation remains private while this showcase repository hosts the full architectural case study, verified demo cuts, and system benchmarks. Open to talking Applied AI Systems, Agentic Harnesses, and AI Infrastructure/DevEx via [LinkedIn](https://www.linkedin.com/in/alexgoresch/).*
+
